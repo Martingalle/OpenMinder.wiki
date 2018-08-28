@@ -12,6 +12,10 @@
 * **opinion.creator** => single user: user that has created the opinion
 * **opinion.tracks** => array of tracks: tracks that respond to this opinion
 * **opinion.genres** => array of genres: genres of previous tracks
+* **opinion.genres_occurrences** => hash: keys are ids of genres and values are number of times the genre appears in the opinion (the hash is ordered by genres ids)
+* **opinion.genres_occurrences_desc** => previous hash ordered by number of times the genre appear in the opinion (descendant)
+* **opinion.main_genre** => main genre appearing in the opinion
+* **opinion.secondary_genre** => secondary main genre appearing in the opinion
 
 ### Track
 * **track.creator** => single user: user that has created the opinion

@@ -22,6 +22,9 @@
 * **track.genre** => single genre: genre of the track
 * **track.opinion** => single opinion: opinion on which the track respond
 * **track.users_voting** => users that had voted to the track
+* **track.upvotes** => count of upvotes
+* **track.downvotes** => count of downvotes
+* **track.score** => difference between upvotes and downvotes
 
 ### Vote
 * **vote.user** => single user: user that has voted

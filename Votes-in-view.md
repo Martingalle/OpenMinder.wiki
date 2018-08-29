@@ -1,4 +1,4 @@
-```ruby
+```
 <ul>
   <% @opinion.tracks[0..3].each do |track| %>
     <li>

@@ -1,3 +1,24 @@
+Soit le CSS suivant : 
+
+```
+.upvoted {
+  font-weight: bold;
+  color: green;
+}
+
+.downvoted {
+  font-weight: bold;
+  color: red;
+}
+
+.unvoted {
+  font-weight: bold;
+  color: gray;
+}
+```
+
+L'adaptation de la classe pour un vote est : 
+
 ```
 <ul>
   <% @opinion.tracks[0..3].each do |track| %>
